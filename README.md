@@ -13,7 +13,13 @@ To install Lunaria:
 scoop install nekoium/lunaria
 ```
 
-Adding the bucket makes both packages available; it installs only the apps you request. If you already added `nekoium`, run only the install command.
+Adding the bucket makes these packages available; it installs only the apps you request. If you already added `nekoium`, run only the install command.
+
+To install [Allium](https://github.com/nekoium/Allium), a temporary inbox for text and images:
+
+```powershell
+scoop install nekoium/allium
+```
 
 Quit the app before updating:
 

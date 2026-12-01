@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 SOURCES = {
     "myosotis": "https://raw.githubusercontent.com/nekoium/Myosotis/master/bucket/myosotis.json",
     "lunaria": "https://raw.githubusercontent.com/nekoium/Lunaria/main/bucket/lunaria.json",
+    "allium": "https://raw.githubusercontent.com/nekoium/Allium/main/bucket/allium.json",
 }
 
 
